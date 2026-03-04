@@ -1,0 +1,44 @@
+######################################
+# Unity generated folders
+######################################
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+######################################
+# Visual Studio / Rider
+######################################
+
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.booproj
+*.pidb
+*.suo
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vsconfig
+
+######################################
+# Plastic SCM (Unity Version Control)
+######################################
+
+.plastic/
+ignore.conf
+
+######################################
+# OS generated
+######################################
+
+.DS_Store
+Thumbs.db
